@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.0",
+    "version":  "4.2.1",
     "date":  "2026-12-29",
-    "notes":  "v4.2.0：接入 GitHub 在线自动更新（内置国内多线路 CDN 加速，无需代理即可使用），历史评价独立保存在系统文档目录永不丢失",
-    "repoPath":  "releases/v4.2.0/muselog-update.zip",
-    "releaseUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.0/muselog-update-v4.2.0.zip",
-    "downloadUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.0/muselog-update-v4.2.0.zip",
-    "sha256":  "8784e1b39a24982affcda19a841aa59a52bb3f431552afc67207ae61d5d92062"
+    "notes":  "v4.2.1：修复设置页及各页面 ? 悬停提示气泡被下方毛玻璃卡片遮挡模糊的问题（改为顶层 Portal 悬浮渲染并支持智能贴边）",
+    "repoPath":  "releases/v4.2.1/muselog-update.zip",
+    "releaseUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.1/muselog-update-v4.2.1.zip",
+    "downloadUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.1/muselog-update-v4.2.1.zip",
+    "sha256":  "cd851fe2cbbd9224a1e120da7a17e559b4d1e6aa9ca2c9e0f1374c7b5f965669"
 }
