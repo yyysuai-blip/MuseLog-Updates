@@ -1,0 +1,9 @@
+{
+    "version":  "4.2.0",
+    "date":  "2026-12-29",
+    "notes":  "v4.2.0：接入 GitHub 在线自动更新（内置国内多线路 CDN 加速，无需代理即可使用），历史评价独立保存在系统文档目录永不丢失",
+    "repoPath":  "releases/v4.2.0/muselog-update.zip",
+    "releaseUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.0/muselog-update-v4.2.0.zip",
+    "downloadUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.0/muselog-update-v4.2.0.zip",
+    "sha256":  "cdd176587c973788fa68a0cde3ef8044c5e93b7ae184bda15beefaefecf215f3"
+}

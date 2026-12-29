@@ -1,2 +1,7 @@
-# MuseLog-Updates
-MuseLog (拾光集) desktop auto-update manifests and incremental patches
+# 拾光集 (MuseLog) 自动更新发布仓库
+
+本仓库仅用于托管 **拾光集 (MuseLog)** 桌面端软件的在线更新清单（`latest.json`）与轻量级增量更新包，不包含任何用户个人评价数据。
+
+- 当前最新版本：**v4.2.0**（2026-12-29）
+- 更新说明：v4.2.0：接入 GitHub 在线自动更新（内置国内多线路 CDN 加速，无需代理即可使用），历史评价独立保存在系统文档目录永不丢失
+- 校验值（SHA-256）：`cdd176587c973788fa68a0cde3ef8044c5e93b7ae184bda15beefaefecf215f3`
