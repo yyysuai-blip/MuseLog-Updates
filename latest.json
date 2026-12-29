@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.2",
+    "version":  "4.3.0",
     "date":  "2026-12-29",
-    "notes":  "v4.2.2：彻底修复 Electron 自动更新的 .asar 读写与后台静默重启机制（实机全链路验证通过），并修复悬停提示气泡被毛玻璃卡片遮挡模糊的问题",
-    "repoPath":  "releases/v4.2.2/muselog-update.zip",
-    "releaseUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.2/muselog-update-v4.2.2.zip",
-    "downloadUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.2.2/muselog-update-v4.2.2.zip",
-    "sha256":  "f6c6d69d3d712583a85840160b52d0fb7db641986918bde9219eddca000e4095"
+    "notes":  "v4.3.0：1) 导出完整 JSON 自动内嵌全部自定义封面与壁纸，换机不丢图；2) 新增 Markdown (.md) 单篇/汇总导入支持且文件选择框直接可见；3) 导入旧版无图 JSON 时自动尝试找回原图或无缝回退默认插画封面，彻底消除裂图",
+    "repoPath":  "releases/v4.3.0/muselog-update.zip",
+    "releaseUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.3.0/muselog-update-v4.3.0.zip",
+    "downloadUrl":  "https://github.com/yyysuai-blip/MuseLog-Updates/releases/download/v4.3.0/muselog-update-v4.3.0.zip",
+    "sha256":  "e6b01c9fed5132bf3f3b9d5448430d4def1c6207539617aa134a93ffa5715f5d"
 }
